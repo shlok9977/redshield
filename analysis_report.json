@@ -1,0 +1,13 @@
+{
+    "file_type": ".jpeg",
+    "sha256": "04a21701df45b97198923bc890a42e8d4b6dd9729cfc46a2a2ded77db8baa2ec",
+    "md5": "b1618afd1c75bb0e5988f7aab540e27d",
+    "entropy": 7.926047888319063,
+    "iocs": {
+        "urls": [],
+        "ips": []
+    },
+    "yara_hits": [],
+    "pe_analysis": null,
+    "virustotal": null
+}
